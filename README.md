@@ -9,10 +9,10 @@
 [![SEO Agent](https://img.shields.io/badge/SEO%20Agent-v4.0-green)](SKILL.md)
 [![Links verified](https://img.shields.io/badge/links%20verified-2026--07--18-brightgreen)](#)
 [![Link check](https://github.com/nurdamiron/claude-code-skills/actions/workflows/verify-links.yml/badge.svg)](https://github.com/nurdamiron/claude-code-skills/actions/workflows/verify-links.yml)
-[![Repos](https://img.shields.io/badge/curated%20repos-31-blue)](SKILLS-CATALOG.md)
+[![Repos](https://img.shields.io/badge/curated%20repos-32-blue)](SKILLS-CATALOG.md)
 [![Skills](https://img.shields.io/badge/skills-3000%2B-orange)](SKILLS-CATALOG.md)
 
-**31 curated repos · 12 niches · 3000+ skills** (plus this repo's own 19-sub-skill SEO agent).
+**32 curated repos · 12 niches · 3000+ skills** (plus this repo's own 19-sub-skill SEO agent).
 *Every external link below was verified live via the GitHub API on **2026-07-18** — and re-checked weekly by [CI](.github/workflows/verify-links.yml). No dead links, no inflated star counts.*
 
 </div>
@@ -90,6 +90,7 @@ Superpowers installs via the Anthropic marketplace and also runs on Codex CLI, G
 |---|---|---|
 | **Marketing Skills** | 50+ skills: CRO, copywriting, SEO, analytics, ads, lifecycle email, pricing, launch, programmatic SEO, schema. | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — *~41k ⭐* |
 | **Claude SEO** | 25 sub-skills + 18 sub-agents: technical SEO, hreflang, sitemap, schema, programmatic. | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) — *~12k ⭐* |
+| **Giky API Ad Creative Planning** | Plans two paid-social image concepts with one variable changed and a quote before the operator authorizes a prepaid render. | [`shisan12323/giky-api-claude-code`](https://github.com/shisan12323/giky-api-claude-code/tree/1efedd965dc7fd7d8828892a42f85a3c856f07d9) — *0 ⭐* |
 
 > Need an SEO/GEO audit *right now*? Skip to the [built-in SEO agent](#-bonus-built-in-seo-agent) below — `/seo audit [url]`.
 
@@ -115,7 +116,7 @@ Superpowers installs via the Anthropic marketplace and also runs on Codex CLI, G
 | [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | Curated list with timeline & guides | ~14k ⭐ |
 | [skills.sh](https://skills.sh) | Leaderboard ranked by install count | 🌐 |
 
-**→ Full niche-organized catalog (RU) with 31 verified repos: [SKILLS-CATALOG.md](SKILLS-CATALOG.md)**
+**→ Full niche-organized catalog (RU) with 32 listed repos: [SKILLS-CATALOG.md](SKILLS-CATALOG.md)**
 
 ---
 
